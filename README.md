@@ -4,3 +4,4 @@
 |-------------------------------------------------------------------|-------------------------|
 | [1](https://github.com/jornb/aoc-2026/blob/main/day01/day01.lean) | LEAN with formal proof. |
 | [2](https://github.com/jornb/aoc-2026/blob/main/day02/day02.mojo) | [Mojo](mojolang.org)    |
+| [3](https://github.com/jornb/aoc-2026/blob/main/day03/day03.py)   | Python                  |
